@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: forgedg-pulse-edge
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 7000
+      - key: CLOUD_SAFE
+        value: "1"
