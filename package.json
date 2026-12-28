@@ -1,7 +1,7 @@
 {
   "name": "forgedg-pulse",
-  "version": "75.0.0",
-  "description": "ForgeDG PULSE • High-Throughput Edge Media Orchestrator, 320-Peer P2P & Time-Synced AI Lektor",
+  "version": "125.0.0",
+  "description": "Universal Hyper-Edge 4K Video, Sonic Hi-Fi Music & Neural AI Audiobook OS by ForgeDG (forgedg.tech)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -14,5 +14,6 @@
     "node-edge-tts": "^1.2.12",
     "webtorrent": "^3.0.21"
   },
-  "author": "Adam Kaczorowski — CEO & Founder, ForgeDG (forgedg.tech)"
+  "author": "Adam Kaczorowski - CEO & Founder, ForgeDG (https://forgedg.tech)",
+  "homepage": "https://forgedg.tech"
 }
